@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Runtime save file
+save_game.json
+
+# Screenshots (development artifacts)
+screenshots/
